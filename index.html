@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KMAA Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0a1f44;
+    color: #f5f5dc;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed') no-repeat center/cover;
+    height: 100vh;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(10,31,68,0.85);
+    height: 100%;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    width: 90px;
+    border-radius: 50%;
+}
+
+header h1 {
+    margin-left: 15px;
+    font-size: 40px;
+}
+
+/* HERO TEXT */
+.hero-text {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+}
+
+.hero-text p {
+    font-style: italic;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* ANIMATION */
+.fade {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    width: 300px;
+    background: #081a36;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card p {
+    padding: 10px;
+}
+
+/* GALLERY */
+.gallery input {
+    margin: 10px;
+}
+
+/* FLOAT BUTTONS */
+.float-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.float-btn a {
+    display: block;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp { background: #25D366; }
+.map { background: #007bff; }
+
+footer {
+    text-align: right;
+    padding: 10px;
+    background: #081a36;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<div class="overlay">
+
+<header>
+<img src="logo.png">
+<h1>KUNG FU KARATE MARTIAL ARTS ACADEMY</h1>
+</header>
+
+<div class="hero-text">
+<h2>Train Your Mind & Body</h2>
+<p>“Be water, my friend.” – Bruce Lee</p>
+</div>
+
+</div>
+</div>
+
+<!-- MARTIAL ARTS -->
+<section class="fade">
+<h2>Our Training</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e">
+<p><b>Karate</b> – Discipline, power, and self-defense mastery.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608889175123-8ee362201f6b">
+<p><b>Kung Fu</b> – Flow, flexibility, and balance.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617059322006-0f08c1b3d1c0">
+<p><b>Taekwondo</b> – Speed, agility, and strong kicks.</p>
+</div>
+</div>
+</section>
+
+<!-- DIRECTOR -->
+<section class="fade">
+<h2>Grand Master Dr. T. Gopi Krishna</h2>
+<p>
+Founder & Director, Chief Examiner – KMAA <br>
+Vice President – TASMO | General Secretary – KMASA <br><br>
+
+With 26+ years of excellence, he stands as a pillar of martial arts mastery.
+Inspired by Bruce Lee’s philosophy, he teaches that true strength lies in discipline,
+self-control, and continuous growth.
+
+He shapes students into fearless fighters and respectful individuals.
+</p>
+</section>
+
+<!-- BENEFITS -->
+<section class="fade">
+<h2>Benefits of Martial Arts</h2>
+<p>
+Builds discipline and respect.<br>
+Improves physical fitness.<br>
+Enhances mental strength.<br>
+Boosts confidence.<br>
+Teaches self-defense.<br>
+Improves flexibility.<br>
+Reduces stress.<br>
+Increases focus.<br>
+Builds leadership.<br>
+Promotes healthy lifestyle.<br>
+Develops courage.<br>
+Sharpens reflexes.<br>
+Encourages patience.<br>
+Strengthens body.<br>
+Improves coordination.<br>
+Builds character.<br>
+Enhances stamina.<br>
+Teaches responsibility.<br>
+Creates positive mindset.<br>
+Improves overall personality.
+</p>
+</section>
+
+<!-- TOURNAMENT -->
+<section class="fade">
+<h2>Tournament Opportunities</h2>
+<p>
+We train students to compete in state, national, and international tournaments.
+Our structured training programs prepare students with techniques, stamina,
+and confidence required for competitions.
+
+Students gain exposure, recognition, and experience.
+We guide them in rules, strategies, and performance.
+Participation boosts confidence and career growth in martial arts.
+</p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery fade">
+<h2>Gallery</h2>
+<input type="file" accept="image/*" capture="camera">
+<input type="file" accept="video/*" capture="camcorder">
+</section>
+
+<!-- CONTACT -->
+<section class="fade">
+<h2>Contact Us</h2>
+<p>
+📍 Nizampet & Mallampet <br>
+📞 7981366211 <br>
+💬 9849458772
+</p>
+</section>
+
+<!-- FLOAT BUTTONS -->
+<div class="float-btn">
+<a href="https://wa.me/919849458772" class="whatsapp">WhatsApp</a>
+<a href="https://maps.app.goo.gl/ZMnDDFUJAUyjvKiv9" class="map">Maps</a>
+</div>
+
+<footer>
+Designed by SAICHAND & Team
+</footer>
+
+</body>
+</html>
